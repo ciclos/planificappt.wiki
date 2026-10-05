@@ -14,16 +14,21 @@ Estimar las tareas de los Estudiantes en función de lo que cada Estudiante suel
 
 ## Padres
 ### Descripción del usuario objetivo
+Padres trabajadores que les falta tiempo para organizar sus tareas y las de sus hijos.
 ### Motivación
+Compaginar la vida laboral con la vida familiar.
 ### Escenarios de uso
 
 ## Empresario
 ### Descripción del usuario objetivo
+Empresario con muchas personas a su cargo que tiene que asignarles tareas.
 ### Motivación
+Gestionar las tareas de cada trabajador o sector de la empresa.
 ### Escenarios de uso
 
 ## Jubilado
 ### Descripción del usuario objetivo
+
 ### Motivación
 ### Escenarios de uso
 
