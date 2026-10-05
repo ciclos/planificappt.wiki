@@ -9,6 +9,7 @@ La falta de tiempo para realizar la alta carga de tareas que tiene el alumno.
 ### Descripción del usuario objetivo
 Profesor que tiene x Estudiantes para poder asignar y/o editar tareas a los mismos.
 ### Motivación
+Estimar las tareas de los Estudiantes en función de lo que cada Estudiante suele tardar en realizar las tareas.
 ### Escenarios de uso
 
 ## Padres
