@@ -1,7 +1,8 @@
 ## Estudiante
 ### Descripción del usuario objetivo
-organizar las diferentes tareas de los módulos
+Alumno de FP que quiere organizar las diferentes tareas de los módulos.
 ### Motivación
+La falta de tiempo para realizar la alta carga de tareas.
 ### Escenarios de uso
 
 
