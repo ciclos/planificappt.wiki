@@ -5,6 +5,11 @@ Alumno de FP que quiere organizar las diferentes tareas de los módulos.
 La falta de tiempo para realizar la alta carga de tareas que tiene el alumno.
 ### Escenarios de uso
 
+## Profesor
+### Descripción del usuario objetivo
+Profesor que tiene x Estudiantes para poder asignar y/o editar tareas a los mismos.
+### Motivación
+### Escenarios de uso
 
 ## Padres
 ### Descripción del usuario objetivo
